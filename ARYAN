@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>MY STUDENT WEBSITE</title>
+</head>
+<body>
+<h1> HELLO, I AM ARYAN GOEL</h1>
+<p> I AM A STUDENT </p>
+<h2> EDUCATOR </h2>
+<p> BACHELOR STUDENT </p>
+<h2> SKILLS</h2>
+<ul>
+<li>PYTHON</li>
+<li>C LANGUAGE</li>
+<li>AI BASICS</li>
+</ul>
+<h2>CONTACT</h2>
+<p>EMAIL: aryangoel658@gmail.com</p>
+</body>
+</html>
